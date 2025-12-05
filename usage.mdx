@@ -1,0 +1,172 @@
+---
+title: Usage Guide
+description: Learn how to effectively use Brahim idt Documentation for your projects
+---
+
+## Effective Documentation Practices
+
+Master the art of creating and maintaining high-quality documentation with Brahim idt. This guide covers best practices, workflows, and tips for getting the most out of your documentation platform.
+
+<Columns cols={3}>
+  <Card title="Content Creation" icon="edit" href="#content">
+    Best practices for writing clear documentation.
+  </Card>
+  <Card title="Workflow Management" icon="workflow" href="#workflow">
+    Organize your documentation process.
+  </Card>
+  <Card title="Team Collaboration" icon="users" href="#collaboration">
+    Work effectively with your team.
+  </Card>
+</Columns>
+
+## Content Creation Best Practices
+
+Create documentation that is clear, concise, and valuable to your audience.
+
+<Tabs>
+  <Tab title="Structure" icon="layers">
+    <Steps>
+      <Step title="Plan" icon="target">Outline your document structure before writing.</Step>
+      <Step title="Write" icon="pencil">Use clear, concise language and active voice.</Step>
+      <Step title="Review" icon="eye">Have team members review for clarity and accuracy.</Step>
+      <Step title="Publish" icon="globe">Make your documentation available to the right audience.</Step>
+    </Steps>
+    
+    <Callout kind="tip">Use headings, lists, and formatting to improve readability.</Callout>
+  </Tab>
+  <Tab title="Formatting" icon="type">
+    <Expandable title="Markdown Tips" default-open="false">
+      - Use `#` for headings (H1 not allowed, start with H2)
+      - `**bold**` and `*italic*` for emphasis
+      - `[links](url)` for hyperlinks
+      - `` `code` `` for inline code
+      - Code blocks with language syntax highlighting
+    </Expandable>
+    
+    <CodeGroup tabs="Headers,Lists">
+      ````markdown
+      ## Main Section
+      ### Subsection
+      
+      This is a paragraph with **bold text** and *italic text*.
+      
+      [Link to another page](usage)
+      
+      Use `inline code` for technical terms.
+      ````
+      ````markdown
+      1. Ordered list item
+      2. Another item
+      
+      - Unordered list
+      - Another item
+        - Nested item
+      
+      | Column 1 | Column 2 |
+      |----------|----------|
+      | Data 1   | Data 2   |
+      ````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Workflow Management
+
+Organize your documentation process for maximum efficiency.
+
+<Steps>
+  <Step title="Define Process" icon="clipboard">Establish clear guidelines for documentation creation and maintenance.</Step>
+  <Step title="Assign Roles" icon="users">Designate writers, reviewers, and approvers.</Step>
+  <Step title="Set Deadlines" icon="calendar">Establish timelines for documentation tasks.</Step>
+  <Step title="Monitor Progress" icon="bar-chart">Track completion and quality metrics.</Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Workflow Templates" default-open="false">
+    - API Documentation: Plan → Write → Test → Review → Publish
+    - User Guides: Research → Outline → Draft → Edit → Finalize
+    - Knowledge Base: Identify Gap → Create → Categorize → Publish
+  </Expandable>
+  <Expandable title="Quality Assurance" default-open="false">
+    - Peer reviews for technical accuracy
+    - User testing for clarity
+    - Regular audits for outdated content
+    - Automated checks for broken links
+  </Expandable>
+</ExpandableGroup>
+
+## Team Collaboration Strategies
+
+Maximize productivity through effective team collaboration.
+
+<Tabs>
+  <Tab title="Communication" icon="message-square">
+    <Callout kind="info">Use comments and mentions to facilitate discussions within documents.</Callout>
+    
+    <Steps>
+      <Step title="Comment" icon="message-circle">Add comments to specific sections for feedback.</Step>
+      <Step title="Mention" icon="at-sign">Use @mentions to notify team members.</Step>
+      <Step title="Resolve" icon="check">Mark comments as resolved when addressed.</Step>
+    </Steps>
+  </Tab>
+  <Tab title="Version Control" icon="git-branch">
+    <Expandable title="Version Management" default-open="false">
+      - Create branches for major changes
+      - Use descriptive commit messages
+      - Compare versions before merging
+      - Maintain version history for auditing
+    </Expandable>
+    
+    <CodeGroup tabs="Create Branch,Merge Changes">
+      ````javascript
+      // Create a branch for new feature documentation
+      await client.createBranch({
+        documentId: 'doc_123',
+        branchName: 'feature-auth-docs',
+        description: 'Documentation for new authentication features'
+      });
+      ````
+      ````javascript
+      // Merge branch changes
+      await client.mergeBranch({
+        documentId: 'doc_123',
+        sourceBranch: 'feature-auth-docs',
+        targetBranch: 'main',
+        message: 'Added comprehensive authentication guide'
+      });
+      ````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Content Maintenance
+
+Keep your documentation current and accurate.
+
+| Maintenance Task | Frequency | Responsibility |
+|------------------|-----------|----------------|
+| Review for accuracy | Monthly | Subject matter experts |
+| Update examples | Quarterly | Development team |
+| Check links | Weekly | Automation tools |
+| Archive obsolete content | Annually | Documentation team |
+
+<Callout kind="alert">Outdated documentation can be more harmful than no documentation.</Callout>
+
+## Measuring Success
+
+Track the effectiveness of your documentation efforts.
+
+<Expandable title="Key Metrics" default-open="false">
+  - Page views and unique visitors
+  - Search query success rates
+  - User feedback scores
+  - Time to find information
+  - Documentation coverage percentage
+</Expandable>
+
+<Steps>
+  <Step title="Set Goals" icon="target">Define what success looks like for your documentation.</Step>
+  <Step title="Track Metrics" icon="bar-chart">Use analytics tools to monitor usage patterns.</Step>
+  <Step title="Gather Feedback" icon="message-square">Collect user feedback through surveys and comments.</Step>
+  <Step title="Iterate" icon="refresh">Use insights to improve content and processes.</Step>
+</Steps>

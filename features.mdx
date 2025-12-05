@@ -1,0 +1,163 @@
+---
+title: Features
+description: Explore the key features and capabilities of Brahim idt Documentation
+---
+
+## Core Features Overview
+
+Brahim idt Documentation offers a comprehensive set of features designed to streamline your documentation workflow. From collaborative editing to advanced search capabilities, discover how these tools can enhance your team's productivity.
+
+<Columns cols={3}>
+  <Card title="Real-time Collaboration" icon="users" href="#collaboration">
+    Edit documents simultaneously with your team.
+  </Card>
+  <Card title="Advanced Search" icon="search" href="#search">
+    Find content instantly across all projects.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#versioning">
+    Track changes and maintain document history.
+  </Card>
+</Columns>
+
+## Real-time Collaboration
+
+Collaborate seamlessly with your team using real-time editing features.
+
+<Tabs>
+  <Tab title="Live Editing" icon="edit">
+    <Callout kind="info">Multiple users can edit the same document simultaneously with changes appearing instantly.</Callout>
+    
+    <Steps>
+      <Step title="Open Document" icon="file-text">Navigate to any document in your project.</Step>
+      <Step title="Invite Collaborators" icon="users">Share the document link or invite via email.</Step>
+      <Step title="Edit Together" icon="pencil">Make changes that sync in real-time.</Step>
+    </Steps>
+  </Tab>
+  <Tab title="Comments & Reviews" icon="message-square">
+    <Expandable title="Comment Features" default-open="false">
+      - Threaded discussions on specific sections
+      - @mentions for team notifications
+      - Resolve comments when addressed
+      - Comment history and archiving
+    </Expandable>
+    
+    <CodeGroup tabs="Add Comment,Resolve Comment">
+      ````javascript
+      // Add a comment to a document section
+      await client.addComment({
+        documentId: 'doc_123',
+        sectionId: 'intro',
+        content: 'This section needs clarification',
+        mentions: ['@john.doe']
+      });
+      ````
+      ````javascript
+      // Resolve a comment
+      await client.resolveComment({
+        commentId: 'comment_456',
+        resolution: 'Updated the section with more details'
+      });
+      ````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Advanced Search and Discovery
+
+Find exactly what you need with powerful search capabilities.
+
+| Search Feature | Description |
+|----------------|-------------|
+| Full-text Search | Search across all document content |
+| Faceted Filters | Filter by author, date, tags, or project |
+| Semantic Search | Find related content by meaning |
+| Saved Searches | Save frequently used search queries |
+
+<Steps>
+  <Step title="Access Search" icon="search">Use the search bar in the top navigation.</Step>
+  <Step title="Enter Query" icon="keyboard">Type your search terms or use advanced operators.</Step>
+  <Step title="Filter Results" icon="filter">Use filters to narrow down results.</Step>
+  <Step title="Save Search" icon="bookmark">Save important searches for quick access.</Step>
+</Steps>
+
+<Callout kind="tip">Use quotes for exact phrases and operators like `author:john` for specific filters.</Callout>
+
+## Version Control and History
+
+Track document changes and maintain a complete history.
+
+<ExpandableGroup>
+  <Expandable title="Version Features" default-open="false">
+    - Automatic versioning on every save
+    - Compare versions side-by-side
+    - Restore previous versions
+    - Branch documents for major changes
+  </Expandable>
+  <Expandable title="Best Practices" default-open="false">
+    - Commit meaningful changes with descriptions
+    - Use branches for experimental content
+    - Regularly review version history
+    - Set up automated backups
+  </Expandable>
+</ExpandableGroup>
+
+<Tabs>
+  <Tab title="Compare Versions" icon="git-compare">
+    <CodeGroup tabs="Compare Versions,Restore Version">
+      ````javascript
+      // Compare two document versions
+      const comparison = await client.compareVersions({
+        documentId: 'doc_123',
+        version1: 'v1.2',
+        version2: 'v1.3'
+      });
+      ````
+      ````javascript
+      // Restore a previous version
+      await client.restoreVersion({
+        documentId: 'doc_123',
+        versionId: 'v1.2',
+        reason: 'Reverting incorrect changes'
+      });
+      ````
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Integration Capabilities
+
+Connect Brahim idt with your favorite tools and platforms.
+
+<Columns cols={2}>
+  <Card title="GitHub Integration" icon="github" href="#">
+    Sync documentation with your code repositories.
+  </Card>
+  <Card title="Slack Notifications" icon="message-square" href="#">
+    Get notified about documentation updates.
+  </Card>
+</Columns>
+
+## Security and Compliance
+
+Keep your documentation secure with enterprise-grade features.
+
+<Callout kind="success">Brahim idt is SOC 2 Type II compliant and supports GDPR requirements.</Callout>
+
+| Security Feature | Benefit |
+|------------------|---------|
+| End-to-end Encryption | Data encrypted in transit and at rest |
+| SSO Integration | Use your existing identity provider |
+| Audit Logs | Track all access and changes |
+| Data Residency | Choose where your data is stored |
+
+## Customization Options
+
+Tailor Brahim idt to match your brand and workflow.
+
+<Expandable title="Customization Features" default-open="false">
+  - Custom branding and themes
+  - API webhooks for automation
+  - Custom fields and metadata
+  - Workflow automation rules
+  - White-label options for enterprises
+</Expandable>
